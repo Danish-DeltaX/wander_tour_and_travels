@@ -1,0 +1,497 @@
+/* ================================================================
+   WANDER PLATFORM — UNIFIED SCULPTED EDITORIAL DESIGN SYSTEM
+   Every secondary page, workspace, modal, and admin module shares
+   the exact warm alabaster, sculpted cream, deep cobalt, and soft
+   tactile claymorphic visual language of the Wander Home page.
+   ================================================================ */
+
+.platform-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 70;
+  background: rgba(246, 242, 234, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 6px 22px rgba(68, 57, 42, 0.05);
+}
+
+.platform-topbar-inner {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 11px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.platform-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(255, 253, 249, 0.72);
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
+  box-shadow: inset 0 1px 3px rgba(71, 61, 46, 0.05);
+}
+
+.platform-nav-link {
+  padding: 7px 15px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #46576c;
+  text-decoration: none;
+  transition: background 0.22s ease, color 0.22s ease, box-shadow 0.22s ease;
+  white-space: nowrap;
+}
+
+.platform-nav-link:hover {
+  background: rgba(27, 63, 107, 0.08);
+  color: #1b3f6b;
+}
+
+.platform-nav-link.active {
+  background: linear-gradient(155deg, #275182 0%, #15355b 100%);
+  color: #ffffff;
+  box-shadow: 0 6px 14px rgba(23, 54, 93, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.demo-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fcf4df 0%, #f5e6c0 100%);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  color: #7c560d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 3px 8px rgba(156, 112, 18, 0.08);
+}
+
+.page-wrap {
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 22px 24px 72px;
+}
+
+/* Reusable Painterly Editorial Page Hero Banner */
+.page-hero-banner {
+  position: relative;
+  border-radius: 32px;
+  overflow: hidden;
+  border: 5px solid #faf7f1;
+  box-shadow: 0 16px 36px rgba(59, 49, 36, 0.11), 0 4px 10px rgba(59, 49, 36, 0.05);
+  margin-bottom: 24px;
+  min-height: 176px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 28px 32px;
+  background-color: #244b78;
+}
+
+.page-hero-banner img.banner-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.page-hero-banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    98deg,
+    rgba(16, 40, 68, 0.8) 0%,
+    rgba(22, 52, 86, 0.56) 52%,
+    rgba(20, 48, 80, 0.22) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.page-hero-banner > *:not(img.banner-bg) {
+  position: relative;
+  z-index: 2;
+}
+
+/* Sculpted Warm Claymorphic Surface (replaces flat boxy cards everywhere) */
+.saas-card {
+  background: linear-gradient(155deg, rgba(255, 253, 249, 0.96) 0%, rgba(246, 241, 232, 0.94) 100%);
+  border: 2px solid rgba(255, 255, 255, 0.94);
+  border-radius: 26px;
+  box-shadow:
+    0 12px 28px rgba(71, 61, 46, 0.07),
+    0 3px 8px rgba(71, 61, 46, 0.04),
+    inset 0 2px 0 rgba(255, 255, 255, 0.9);
+}
+
+.saas-card-pad {
+  padding: 22px 24px;
+}
+
+/* Sculpted Primary Cobalt Pill Button */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: linear-gradient(155deg, #275182 0%, #15355b 100%);
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 600;
+  border: 1.5px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 8px 18px rgba(23, 54, 93, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, filter 0.2s ease;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(23, 54, 93, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  filter: brightness(1.04);
+}
+
+.btn-primary:active {
+  transform: scale(0.97);
+}
+
+/* Sculpted Cream Clay Secondary Pill Button */
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 17px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fdfbf7 0%, #efe9dc 100%);
+  color: #1f334b;
+  border: 1.5px solid rgba(255, 255, 255, 0.96);
+  box-shadow: 0 5px 14px rgba(71, 61, 46, 0.08), inset 0 1px 1px rgba(255, 255, 255, 0.95);
+  font-size: 13px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  transform: translateY(-1px);
+  color: #1b3f6b;
+  box-shadow: 0 8px 18px rgba(71, 61, 46, 0.12), inset 0 1px 1px rgba(255, 255, 255, 1);
+}
+
+.btn-secondary:active {
+  transform: scale(0.97);
+}
+
+.btn-sm {
+  padding: 6px 13px;
+  font-size: 12px;
+  border-radius: 999px;
+}
+
+/* Tactile Warm Inset Form Inputs */
+.saas-input,
+.saas-select,
+.saas-textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: #f5f1e8;
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
+  box-shadow: inset 0 2px 5px rgba(71, 61, 46, 0.06), inset 0 -1px 2px rgba(255, 255, 255, 0.9);
+  color: #1a2a3f;
+  font-size: 13.5px;
+  font-family: inherit;
+  font-weight: 500;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.saas-input:focus,
+.saas-select:focus,
+.saas-textarea:focus {
+  background: #fdfbf7;
+  border-color: rgba(27, 63, 107, 0.45);
+  box-shadow: 0 0 0 3px rgba(27, 63, 107, 0.1), inset 0 1px 2px rgba(71, 61, 46, 0.04);
+}
+
+/* Soft Sculpted Status Badges */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  border: 1px solid rgba(255, 255, 255, 0.78);
+}
+
+.badge-green { background: #e1f2e9; color: #1a683e; }
+.badge-blue { background: #e1edf7; color: #1b3f6b; }
+.badge-amber { background: #f9edd0; color: #87590a; }
+.badge-red { background: #f9e3e3; color: #9c2d2d; }
+.badge-slate { background: #eae5da; color: #4f5c6e; }
+
+/* Sculpted Floating Workspace Split Layout (Customer & Admin) */
+.workspace-shell {
+  display: grid;
+  grid-template-columns: 266px minmax(0, 1fr);
+  gap: 22px;
+  max-width: 1460px;
+  margin: 0 auto;
+  padding: 20px 24px 56px;
+  align-items: start;
+}
+
+.workspace-sidebar {
+  background: linear-gradient(160deg, rgba(253, 251, 247, 0.96) 0%, rgba(244, 239, 229, 0.94) 100%);
+  border: 2px solid rgba(255, 255, 255, 0.95);
+  border-radius: 28px;
+  box-shadow: 0 14px 32px rgba(71, 61, 46, 0.08), inset 0 2px 0 rgba(255, 255, 255, 0.95);
+  padding: 18px 12px 22px;
+  position: sticky;
+  top: 76px;
+  max-height: calc(100vh - 96px);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sidebar-group-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  margin-top: 8px;
+  border-radius: 12px;
+  font-size: 10.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #748091;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.sidebar-group-toggle:hover {
+  color: #1b3f6b;
+  background: rgba(27, 63, 107, 0.05);
+}
+
+.planning-subtabs {
+  display: inline-flex;
+  gap: 4px;
+  padding: 5px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ede7db 0%, #f4efe5 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  box-shadow: inset 0 2px 4px rgba(71, 61, 46, 0.06);
+  margin-bottom: 18px;
+}
+
+.planning-subtab {
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #46576c;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.planning-subtab.active {
+  background: linear-gradient(155deg, #275182 0%, #15355b 100%);
+  color: #ffffff;
+  box-shadow: 0 6px 14px rgba(23, 54, 93, 0.24);
+}
+
+.workspace-nav-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 13px;
+  border-radius: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #3f4f63;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.workspace-nav-btn:hover {
+  background: rgba(255, 255, 255, 0.78);
+  color: #1b3f6b;
+}
+
+.workspace-nav-btn.active {
+  background: linear-gradient(155deg, #275182 0%, #15355b 100%);
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(23, 54, 93, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.workspace-main {
+  padding: 2px 4px 48px;
+  min-width: 0;
+}
+
+/* Framed Warm Data Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  border-radius: 24px;
+  border: 2px solid rgba(255, 255, 255, 0.94);
+  background: linear-gradient(160deg, #fdfbf7 0%, #f6f1e8 100%);
+  box-shadow: 0 12px 26px rgba(71, 61, 46, 0.06);
+  padding: 6px;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+}
+
+.data-table th {
+  text-align: left;
+  padding: 12px 15px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7788;
+  border-bottom: 1.5px solid rgba(71, 61, 46, 0.07);
+  white-space: nowrap;
+}
+
+.data-table td {
+  padding: 13px 15px;
+  border-bottom: 1px solid rgba(71, 61, 46, 0.05);
+  color: #1f3045;
+  vertical-align: middle;
+}
+
+.data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.data-table tbody tr {
+  transition: background 0.18s ease;
+}
+
+.data-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.72);
+}
+
+/* Sculpted CRM Kanban Pipeline */
+.crm-board {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(230px, 1fr));
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 16px;
+}
+
+.crm-col {
+  background: linear-gradient(160deg, rgba(246, 241, 232, 0.92) 0%, rgba(238, 232, 220, 0.9) 100%);
+  border: 2px solid rgba(255, 255, 255, 0.88);
+  border-radius: 22px;
+  padding: 13px;
+  min-height: 290px;
+  box-shadow: inset 0 2px 6px rgba(71, 61, 46, 0.04);
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.catalog-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.catalog-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.detail-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) 365px;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 1100px) {
+  .workspace-shell {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+  .workspace-sidebar {
+    position: static;
+    max-height: none;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .workspace-nav-btn {
+    width: auto;
+  }
+  .detail-split {
+    grid-template-columns: 1fr;
+  }
+  .catalog-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .platform-nav-links {
+    display: none;
+  }
+}
+
+@media (max-width: 680px) {
+  .catalog-grid-3,
+  .catalog-grid-2,
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+  .workspace-main,
+  .page-wrap {
+    padding: 14px 12px 48px;
+  }
+  .page-hero-banner {
+    padding: 22px 20px;
+    border-radius: 24px;
+  }
+}
